@@ -58,6 +58,12 @@ p{
 margin-bottom: 30px;
 }
 
+.leftside img {
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;  /* removes black background */
+}
+
 
 .rightside{
     margin-left: 0px;
@@ -202,7 +208,11 @@ margin-bottom: 30px;
      height: auto;
      width: 100%;
   }
-
+.leftside img {
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;  /* removes black background */
+}
 
 
   }
